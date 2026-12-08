@@ -1,0 +1,43 @@
+{
+  "best_metric": 1.8712176084518433,
+  "best_model_checkpoint": "./vit5_finetuned\\checkpoint-125",
+  "epoch": 1.0,
+  "eval_steps": 500,
+  "global_step": 125,
+  "is_hyper_param_search": false,
+  "is_local_process_zero": true,
+  "is_world_process_zero": true,
+  "log_history": [
+    {
+      "epoch": 0.4,
+      "grad_norm": 8.318903923034668,
+      "learning_rate": 4.8e-05,
+      "loss": 2.4948,
+      "step": 50
+    },
+    {
+      "epoch": 0.8,
+      "grad_norm": 9.625121116638184,
+      "learning_rate": 4.600000000000001e-05,
+      "loss": 2.2298,
+      "step": 100
+    },
+    {
+      "epoch": 1.0,
+      "eval_loss": 1.8712176084518433,
+      "eval_runtime": 70.3365,
+      "eval_samples_per_second": 0.711,
+      "eval_steps_per_second": 0.185,
+      "step": 125
+    }
+  ],
+  "logging_steps": 50,
+  "max_steps": 1250,
+  "num_input_tokens_seen": 0,
+  "num_train_epochs": 10,
+  "save_steps": 500,
+  "total_flos": 562248917360640.0,
+  "train_batch_size": 4,
+  "trial_name": null,
+  "trial_params": null
+}
